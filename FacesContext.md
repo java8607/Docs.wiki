@@ -1,4 +1,4 @@
-=== Renderizado Componentes ===
+**Renderizado Componentes**
 
        FacesContext context =  FacesContext.getCurrentInstance();
         UIViewRoot viewRoot =  context.getViewRoot();
