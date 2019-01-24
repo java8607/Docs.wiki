@@ -1,10 +1,10 @@
-===*JBOSS*===
+# JBOSS
 
 * Wildfly8 Iniciar servidor
 
 en la carpeta .../bin ejecutar standalone.bat o standalone.sh dependiendo del sistema operativo.
 
-*Wildfly8 error al iniciar jboss-client
+* Wildfly8 error al iniciar jboss-client
 
 Error: Could not find or load the main class Files\Wildfly\wildfly-8.1.0.Final\bin\jboss-cli-logging.properties
 
