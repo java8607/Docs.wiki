@@ -1,4 +1,4 @@
-# MAVEN
+# Comandos
 
 * Añadir jar a carpeta local .m2
 
