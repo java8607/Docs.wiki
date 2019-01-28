@@ -1,1 +1,1 @@
-Welcome to the Docs wiki!
+Notas y documentación referente a programación.
