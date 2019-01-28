@@ -42,4 +42,6 @@ keytool -import -v -noprompt -trustcacerts -alias rootcacert -file PrivateRootCA
 
 keytool -import -v -alias server_cert -file server.cer -keystore keystore.jks -keypass privatepassword -storepass password
 
+## Modificar clave de la llave
 
+keytool -keypasswd -keystore keystore.jks -alias server_cert
