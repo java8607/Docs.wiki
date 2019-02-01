@@ -2,7 +2,7 @@
 
         StringBuilder sb = new StringBuilder();
 
-        String http = BuildConfig.URL_SERVICE+"/security/login";
+        String http = "http://ip:8080/...";
         HttpURLConnection urlConnection=null;
         
         try {
