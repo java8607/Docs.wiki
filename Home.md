@@ -1,1 +1,0 @@
-Notas y documentación referente a programación.
