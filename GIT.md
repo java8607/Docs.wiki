@@ -10,6 +10,7 @@ git checkout -b nuevafuncionalidad
 
 ## Merge branches
 git checkout master
+
 git merge nuevafuncionalidad
 
 ## Push to especific branch
