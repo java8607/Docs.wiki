@@ -1,7 +1,11 @@
-Quitar del GIT el seguimiento sobre ese archivo(Untrack)
+## Quitar del GIT el seguimiento sobre ese archivo(Untrack)
 git rm --cached FILENAME
 
 
-Login
+## Login
 git config --global user.name "Your Name"
 git config --global user.email java@gmail.com
+
+## Push to especific branch
+git push --set-upstream origin sprint5
+
