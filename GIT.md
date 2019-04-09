@@ -9,5 +9,5 @@ git config --global user.email java@gmail.com
 ## Push to especific branch
 git push --set-upstream origin sprint5
 
-## Comparar ramas
+## Compare branches
 git diff --stat master nuevafuncionalidad
