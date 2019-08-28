@@ -18,3 +18,7 @@ git push --set-upstream origin sprint5
 
 ## Compare branches
 git diff --stat master nuevafuncionalidad
+
+## Link local with project GitHub exist
+
+git remote add origin https://github.com/XXXXX/XXX.git
