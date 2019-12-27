@@ -13,6 +13,9 @@ git checkout master
 
 git merge nuevafuncionalidad
 
+## Pull to especific branch
+git pull origin sprint6
+
 ## Push to especific branch
 git push --set-upstream origin sprint5
 
