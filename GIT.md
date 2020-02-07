@@ -6,7 +6,7 @@ git config --global --list
 git config --global user.name "Your Name"
 git config --global user.email java@gmail.com
 
-##Sign Out
+## Sign Out
 git credential-manager remove
 
 ## Create branches
