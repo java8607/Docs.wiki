@@ -2,9 +2,9 @@
 git rm --cached FILENAME
 
 ## Login
-git config --global --list
-git config --global user.name "Your Name"
-git config --global user.email java@gmail.com
+* git config --global --list
+* git config --global user.name "Your Name"
+* git config --global user.email java@gmail.com
 
 ## Sign Out
 git credential-manager remove
