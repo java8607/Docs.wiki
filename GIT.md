@@ -10,8 +10,8 @@ git rm --cached FILENAME
 git credential-manager remove
 
 ## Clone
-git clone <url> [directory]
-git clone --branch <branch name> <url> [directory]
+* git clone <url> [directory]
+* git clone --branch <branch name> <url> [directory]
 
 ## Create branches
 git checkout -b nuevafuncionalidad
