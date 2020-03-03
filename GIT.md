@@ -10,6 +10,7 @@ git rm --cached FILENAME
 git credential-manager remove
 
 ## Clone
+* git branch <-- rama actual
 * git clone <url> [directory]
 * git clone --branch <branch name> <url> [directory]
 
