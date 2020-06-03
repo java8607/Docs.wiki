@@ -19,8 +19,12 @@ git checkout -b nuevafuncionalidad
 
 ## Merge branches
 git checkout master
-
 git merge nuevafuncionalidad
+
+## Merge current branch with master
+first we need to do "git pull"
+git merge origin/master
+
 
 ## Pull to especific branch
 git pull origin sprint6
