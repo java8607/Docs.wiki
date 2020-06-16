@@ -16,6 +16,7 @@ git credential-manager remove
 
 ## Create branches
 git checkout -b nuevafuncionalidad
+Later Push to specific branch
 
 ## Merge branches
 git checkout master
