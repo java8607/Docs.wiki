@@ -18,6 +18,9 @@ git credential-manager remove
 git checkout -b nuevafuncionalidad
 Later Push to specific branch
 
+## Change to another branches
+git checkout [branch's name]
+
 ## Merge branches
 git checkout master
 git merge nuevafuncionalidad
