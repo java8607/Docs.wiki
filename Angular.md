@@ -14,7 +14,7 @@ npm -v
 tsc --version (Typescript)
 
 ## Convert file ts to js
-tsc <filename>.ts
+tsc <<filename>>.ts
 
 ## Automatic Compilation
 tsc -w
