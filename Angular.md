@@ -24,6 +24,10 @@ tsc --watch
 npm install
 npm start
 
+## Solution of  this error " this[kHandle] = new _Hash(algorithm, xofLen); "
+in terminal:
+export NODE_OPTIONS=--openssl-legacy-provider
+
 ## Run project
 ng serve
 
