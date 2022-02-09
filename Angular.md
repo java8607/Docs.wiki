@@ -20,6 +20,10 @@ tsc filename.ts
 tsc -w
 tsc --watch
 
+## import and start project typescript
+npm install
+npm start
+
 ## Run project
 ng serve
 
