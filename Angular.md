@@ -13,6 +13,13 @@ node -v
 npm -v
 tsc --version (Typescript)
 
+## Convert file ts to js
+tsc <filename>.ts
+
+## Automatic Compilation
+tsc -w
+tsc --watch
+
 ## Run project
 ng serve
 
