@@ -12,3 +12,9 @@ mv nombre_archivo_viejo nombre_archivo_nuevo
 
 ### Dar permisos a un Script Sh
  chmod +x nombre_archivo.sh
+
+### Mostrar contenido de un directorio
+ls
+
+### Imprmir la ruta del directorio actual
+pwd
