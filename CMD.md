@@ -1,2 +1,2 @@
-## List state of ports
+## List port status 
 netstat -an
