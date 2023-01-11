@@ -1,0 +1,4 @@
+### MongoDB
+
+## Start database
+mongod
