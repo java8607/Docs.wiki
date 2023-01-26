@@ -29,6 +29,8 @@ git merge nuevafuncionalidad
 first we need to do "git pull"
 git merge origin/master
 
+## Add to files in order to commit
+git add . (path in this case "." for everything)
 
 ## Pull to especific branch
 git pull origin sprint6
