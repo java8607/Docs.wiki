@@ -38,6 +38,11 @@ git pull origin sprint6
 ## Push to especific branch
 git push --set-upstream origin sprint5
 
+## Tag version
+git tag -a v1.0.0 -m "message"
+git tag (for consult version)
+git push --tags (to upload tags to repository)
+
 ## Compare branches
 git diff --stat master nuevafuncionalidad
 
