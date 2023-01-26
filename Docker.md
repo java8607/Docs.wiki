@@ -62,6 +62,7 @@ docker run -d ubuntu sh -c "while true; do date; done"
 docker logs <<nombre contenedor>> (Se utiliza para mostrar el log de un contenedor)
 
 docker logs <<nombre contenedor>> --tail <<numero de lineas a mostrar>>
+
 docker logs <<nombre contenedor>> -f
 
 docker kill <<nombre contenedor>>  (Mata los procesos de un contenedor)
@@ -77,4 +78,5 @@ docker inspect bd7aa > container1.txt (Enviar a un archivo con "> nombre archivo
 docker system (Ver la insfraestructura, df: Show docker disk usage, events: Get real time events from the server, info: Display system-wide information, prune: Remove unused data)
 
 docker cp <<ubicación Nombre del archivo en disco duro>> <<contenedor>>:<<Ubicación Ej: /tmp>> (Copiar archivos del disco duro al contenedor)
+
 docker cp <<contenedor>>:<<Ubicación Ej: /tmp/ejemplo1.txt>> <<Nombre del archivo y ubicación en el disco duro Ej: ".">> (Copiar archivos del contenedor al disco duro )
