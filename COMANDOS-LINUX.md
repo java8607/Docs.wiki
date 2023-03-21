@@ -18,3 +18,6 @@ ls
 
 ### Imprmir la ruta del directorio actual
 pwd
+
+### Mover varios archivos
+mv [OPTIONS] source(Puede usar patrones (*)) destination
