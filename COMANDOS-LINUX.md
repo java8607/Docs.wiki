@@ -16,6 +16,14 @@ mv nombre_archivo_viejo nombre_archivo_nuevo
 ### Mostrar contenido de un directorio
 ls
 
+### Comprimir archivos
+gzip -9 nombre-archivo-no-directorio
+tar -zcvf nombre-archivo-resultante.tar.gz nombre-directorio-o-archivo
+
+### Descomprimir archivos
+gzip -d nombre-archivo-comprimido.gz
+tar -xvzf archivo-comprimido.tar.gz
+
 ### Imprmir la ruta del directorio actual
 pwd
 
