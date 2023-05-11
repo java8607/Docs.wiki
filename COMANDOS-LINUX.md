@@ -29,3 +29,7 @@ pwd
 
 ### Mover varios archivos
 mv [OPTIONS] source(Puede usar patrones (*)) destination
+
+### Procesos que corren sobre un puerto
+ ps -fea |grep 9090
+
