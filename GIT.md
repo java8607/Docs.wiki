@@ -46,6 +46,12 @@ git push --tags (to upload tags to repository)
 ## Compare branches
 git diff --stat master nuevafuncionalidad
 
-## Link local with project GitHub exist
+## Show the log of the changes
+git log
 
-git remote add origin https://github.com/XXXXX/XXX.git
+## Show the files to commit
+git status
+
+## Show the branches 
+git branch
+
