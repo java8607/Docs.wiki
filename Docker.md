@@ -81,4 +81,4 @@ docker cp <<ubicación Nombre del archivo en disco duro>> <<contenedor>>:<<Ubica
 
 docker cp <<contenedor>>:<<Ubicación Ej: /tmp/ejemplo1.txt>> <<Nombre del archivo y ubicación en el disco duro Ej: ".">> (Copiar archivos del contenedor al disco duro )
 
-docker-compose up - extraer imágenes configuradas en el nodo /services y luego las descarga y las monta. 
+docker-compose up <> extraer imágenes configuradas en el nodo /services y luego las descarga y las monta. 
