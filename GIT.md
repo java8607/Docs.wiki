@@ -36,7 +36,7 @@ git add . (path in this case "." for everything)
 git commit -m "<<label of commit>>"
 
 ## Pull to especific branch
-git pull origin sprint6
+git pull origin <<branch name>>
 
 ## Push to especific branch
 git push --set-upstream origin <<sprint5>>
