@@ -33,10 +33,10 @@ git merge origin/master
 git add . (path in this case "." for everything)
 
 ## Commit the changes files 
-git commit -m "<<label of commit>>"
+git commit -m "<label of commit>"
 
 ## Pull to especific branch
-git pull origin <<branch name>>
+git pull origin <branch name>
 
 ## Push to especific branch
 git push --set-upstream origin <<sprint5>>
