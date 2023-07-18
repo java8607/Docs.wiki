@@ -32,8 +32,8 @@ git merge origin/master
 ## Add to files in order to commit
 git add . (path in this case "." for everything)
 
-## Commit to especific branch
-git commit --set-upstream origin master
+## Commit the changes files 
+git commit -m "<<label of commit>>"
 
 ## Pull to especific branch
 git pull origin sprint6
