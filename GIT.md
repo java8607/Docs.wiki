@@ -32,11 +32,14 @@ git merge origin/master
 ## Add to files in order to commit
 git add . (path in this case "." for everything)
 
+## Commit to especific branch
+git commit --set-upstream origin <<master>>
+
 ## Pull to especific branch
 git pull origin sprint6
 
 ## Push to especific branch
-git push --set-upstream origin sprint5
+git push --set-upstream origin <<sprint5>>
 
 ## Tag version
 git tag -a v1.0.0 -m "message"
