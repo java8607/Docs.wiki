@@ -33,7 +33,7 @@ git merge origin/master
 git add . (path in this case "." for everything)
 
 ## Commit to especific branch
-git commit --set-upstream origin <<master>>
+git commit --set-upstream origin master
 
 ## Pull to especific branch
 git pull origin sprint6
