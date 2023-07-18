@@ -80,3 +80,5 @@ docker system (Ver la insfraestructura, df: Show docker disk usage, events: Get 
 docker cp <<ubicación Nombre del archivo en disco duro>> <<contenedor>>:<<Ubicación Ej: /tmp>> (Copiar archivos del disco duro al contenedor)
 
 docker cp <<contenedor>>:<<Ubicación Ej: /tmp/ejemplo1.txt>> <<Nombre del archivo y ubicación en el disco duro Ej: ".">> (Copiar archivos del contenedor al disco duro )
+
+docker-compose up - extraer imágenes configuradas en el nodo /services y luego las descarga y las monta. 
