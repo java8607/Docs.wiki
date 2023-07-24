@@ -39,7 +39,7 @@ git commit -m "[label of commit]"
 git pull origin [branch name]
 
 ## Push to especific branch
-git push --set-upstream origin <<sprint5>>
+git push --set-upstream origin [branch's name]
 
 ## Tag version
 git tag -a v1.0.0 -m "message"
