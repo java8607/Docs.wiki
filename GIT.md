@@ -58,3 +58,6 @@ git status
 ## Show the branches 
 git branch
 
+## Force pull
+git checkout HEAD^ file/to/overwrite
+git pull
