@@ -61,3 +61,6 @@ git branch
 ## Force pull
 git checkout HEAD^ file/to/overwrite
 git pull
+
+## Get changes from other branch
+git checkout origin [branch name] [nombre_archivo]
