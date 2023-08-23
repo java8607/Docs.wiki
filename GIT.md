@@ -25,8 +25,6 @@ git checkout -b nuevafuncionalidad
 * 4- git merge branch1
 * 5- git push --force origin master
 
-Later Push to specific branch
-
 ## Change to another branches
 git checkout [branch's name]
 
