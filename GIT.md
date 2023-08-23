@@ -19,11 +19,12 @@ git checkout -b nuevafuncionalidad
 
 ## Replace master with branch1
 
-git checkout branch1
-git merge -s ours master
-git checkout master
-git merge branch1
-git push --force origin master
+* 1- git checkout branch1
+* 2- git merge -s ours master
+* 3- git checkout master
+* 4- git merge branch1
+* 5- git push --force origin master
+
 Later Push to specific branch
 
 ## Change to another branches
