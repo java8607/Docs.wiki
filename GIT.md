@@ -16,6 +16,14 @@ git credential-manager remove
 
 ## Create branches
 git checkout -b nuevafuncionalidad
+
+## Replace master with branch1
+
+git checkout branch1
+git merge -s ours master
+git checkout master
+git merge branch1
+git push --force origin master
 Later Push to specific branch
 
 ## Change to another branches
