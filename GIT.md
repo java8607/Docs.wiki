@@ -42,10 +42,13 @@ git add . (path in this case "." for everything)
 ## Commit the changes files 
 git commit -m "[label of commit]"
 
+## Reverse commit 
+git reset HEAD~
+
 ## Pull to especific branch
 git pull origin [branch name]
 
-## Push to especific branch
+## Push to especific bran
 git push --set-upstream origin [branch's name]
 
 ## Tag version
