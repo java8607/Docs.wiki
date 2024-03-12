@@ -1,6 +1,6 @@
 ## Comands
 * $@ -> All args
-* >/dev/null 2>&1 -> Disable sending emails
+* /dev/null 2>&1 -> Disable sending emails
 * -lt -> less than
 * -gt -> greater than
 * -f -> File exist
