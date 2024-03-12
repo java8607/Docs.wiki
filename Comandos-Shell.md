@@ -1,11 +1,11 @@
 ## Comands
-$@ -> All args
->/dev/null 2>&1 -> Disable sending emails
--lt -> less than
--gt -> greater than
--f -> File exist
-$expr -> Evaluates a given expression and displays 
-echo $value > file -> print in the file content
+### $@ -> All args
+### >/dev/null 2>&1 -> Disable sending emails
+### -lt -> less than
+### -gt -> greater than
+### -f -> File exist
+### $expr -> Evaluates a given expression and displays 
+### echo $value > file -> print in the file content
 
 ## Crontab comands
 crontab -e: se utiliza para editar crontabs del sistema. Este comando creará un nuevo crontab si aún no se ha hecho.
