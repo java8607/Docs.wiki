@@ -6,7 +6,7 @@
 * -f -> File exist
 * $expr -> Evaluates a given expression and displays 
 * echo $value > file -> print in the file content
-* Nohup -> Still running the process even if closed the shell windows 
+* nohup -> Still running the process even if closed the shell windows 
 
 ## Crontab comands
 crontab -e: se utiliza para editar crontabs del sistema. Este comando creará un nuevo crontab si aún no se ha hecho.
