@@ -74,3 +74,7 @@ git pull
 
 ## Get changes from other branch
 git checkout origin [branch name] [nombre_archivo]
+
+## Split large csv file in smaller csv files
+With Git Bash 
+split myLargeFile.csv -l 10000 
