@@ -1,6 +1,12 @@
 ### Cambiar de usuario
 su nombre_usuario
 
+### Crear directorio
+mkdir directorio
+
+### Copiar todos los archivos de la ruta actual a otro directorio
+cp * nombredirectorio
+
 ### Borrar archivo
 rm -r nombre_directorio
 
