@@ -31,3 +31,5 @@ export NODE_OPTIONS=--openssl-legacy-provider
 ## Run project
 ng serve
 
+## To use custom ports
+npm start -- --port 81 --https_port 443
