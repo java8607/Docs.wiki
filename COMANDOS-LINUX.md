@@ -42,7 +42,7 @@ mv [OPTIONS] source(Puede usar patrones (*)) destination
 ### Dividir archivo en varios
  split [opciones] archivo_original prefijo
 
-## Opciones
+* Opciones
 * -l (de "lineas")
 * -b (de "byte")
 * -n (de "partes")
