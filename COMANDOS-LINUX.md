@@ -40,7 +40,7 @@ mv [OPTIONS] source(Puede usar patrones (*)) destination
  ps -fea |grep 9090
 
 ### Dividir archivo en varios
- split [opciones] archivo_original prefijo
+ split [opciones] archivo_original.ext prefijo
 
 * Opciones
 * -l (de "lineas")
