@@ -39,3 +39,10 @@ mv [OPTIONS] source(Puede usar patrones (*)) destination
 ### Procesos que corren sobre un puerto
  ps -fea |grep 9090
 
+### Dividir archivo en varios
+ split [opciones] archivo_original prefijo
+
+Opciones
+-l (de "lineas")
+-b (de "byte")
+-n (de "partes")
