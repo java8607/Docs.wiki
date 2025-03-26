@@ -33,6 +33,9 @@ tar -xvzf archivo-comprimido.tar.gz
 ### Imprmir la ruta del directorio actual
 pwd
 
+### Limpiar archivos .log
+> output.log
+
 ### Mover varios archivos
 mv [OPTIONS] source(Puede usar patrones (*)) destination
 
