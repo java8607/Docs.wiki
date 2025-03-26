@@ -20,7 +20,7 @@ para guardar :wq para salir sin guardar :qa!
 ## Create branches
 git checkout -b nuevafuncionalidad
 
-## Recreate from the last commit
+## Recreate from the last commit (Local)
 git checkout -- .
 
 ## Replace master with branch1
