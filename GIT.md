@@ -7,9 +7,9 @@ git rm --cached FILENAME
 * git config --global user.email java@gmail.com
 
 ## Sign Out
-git credential-manager erase
-git config --global --edit
-para guardar :wq para salir sin guardar :qa!
+* git credential-manager erase
+* git config --global --edit
+* para guardar :wq para salir sin guardar :qa!
 
 
 ## Clone
