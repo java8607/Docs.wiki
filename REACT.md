@@ -1,3 +1,7 @@
+## Hoja de atajos
+[react-cheatsheet.pdf](https://github.com/user-attachments/files/24975319/react-cheatsheet.pdf)
+
+
 ## Core Hooks
 * ⚙️ useState – store and update state
 * 🔁 useEffect – side effects (fetching, timers, subscriptions)
