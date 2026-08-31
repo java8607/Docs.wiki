@@ -11,6 +11,8 @@ git rm --cached FILENAME
 * git config --global --edit
 * para guardar :wq para salir sin guardar :qa!
 
+* GIT_ASKPASS= git -c credential.helper= push --set-upstream origin IDEAECDECMDCC-11
+
 
 ## Clone
 * git branch <-- rama actual
